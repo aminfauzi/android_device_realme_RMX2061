@@ -19,4 +19,4 @@ DEVICE_PATH := device/realme/RMX2061
 TARGET_OTA_ASSERT_DEVICE := RMX2061
 
 # Properties
-TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
